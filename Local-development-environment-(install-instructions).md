@@ -4,6 +4,9 @@
 * Install a web server (with PHP), e.g., Apache (for Mac [this](https://websitebeaver.com/set-up-localhost-on-macos-high-sierra-apache-mysql-and-php-7-with-sslhttps) or [this](https://coolestguidesontheplanet.com/install-apache-mysql-php-on-macos-mojave-10-14/) link will help)
 
 **Steps**:
-* Create MySQL user (..., ...)
+* Create MySQL user <USER> and password <PSWD>
+* Create MySQL database <DB>
+* Grant all privileges for <USER> on all tables of <DB>
 * Build docker image via ```docker build -t "radio-lahmacun" .```
-
+* Import mock DB dump into <DB> via ```mysql -u bpd -p lokallahma < sql_dump_file```
+* Start docker image via ```docker run --name lahma-wp --rm -e WORDPRESS_DB_HOST=localhost:3306 -e WORDPRESS_DB_USER=<USER> -e WORDPRESS_DB_PASSWORD=<PSWD> -e WORDPRESS_DB_NAME=<>DB -p 9999:80  --volume $(pwd)/lahma:/var/www/html/wp-content/themes/lahma --volume $(pwd)/stable:/var/www/html/wp-content/themes/stable -vv -dt radio-lahmacun``` (note: check if you use the default port number 3306 for MySQL, change it in the command otherwise)
