@@ -2,6 +2,7 @@
 * Install docker
 * Install a database, e.g. MySQL (note: make sure use "Legacy Password Authentication", see links below)
 * Install a web server (with PHP), e.g., Apache (for Mac [this](https://websitebeaver.com/set-up-localhost-on-macos-high-sierra-apache-mysql-and-php-7-with-sslhttps) or [this](https://coolestguidesontheplanet.com/install-apache-mysql-php-on-macos-mojave-10-14/) link will help)
+* Note: you don't need a web server (Apache, NGINX, etc.), it's included in the Docker image (read on)
 
 **Steps**:
 * Create MySQL user <USER> and password <PSWD>
