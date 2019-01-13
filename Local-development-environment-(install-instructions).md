@@ -5,10 +5,14 @@
 * Note: you don't need a web server (Apache, NGINX, etc.), it's included in the Docker image (read on)
 
 **Steps**:
-* Create MySQL user <USER> and password <PSWD>
-* Create MySQL database <DB>
-* Grant all privileges for <USER> on all tables of <DB>
-* Build docker image via ```docker build -t "radio-lahmacun" .```
-* Import mock DB dump into <DB> via ```mysql -u bpd -p lokallahma < sql_dump_file```
-* Start docker image via ```docker run --name lahma-wp --rm -e WORDPRESS_DB_HOST=host.docker.internal:3306 -e WORDPRESS_DB_USER=<USER> -e WORDPRESS_DB_PASSWORD=<PSWD> -e WORDPRESS_DB_NAME=<DB> -p 80:80  --volume $(pwd)/lahma:/var/www/html/wp-content/themes/lahma --volume $(pwd)/stable:/var/www/html/wp-content/themes/stable -vv -dt radio-lahmacun``` (note: check if you use the default port number 3306 for MySQL, change it in the command otherwise)
+* Create a MySQL \<USER\> with some \<PSWD\> (password)
+* Create a MySQL \<DB\> (database)
+* Grant all privileges for \<USER\> on all tables of \<DB\>
+* Build docker image via ```docker build -t "radio-lahmacun" .``` (note: you need to be in directory lahmacun/wp so that the Dockerfile can be found) 
+* Import mock DB dump into \<DB\> via ```mysql -u bpd -p lokallahma < mockup_db.dump``` (note: the dump file can be found in lahmacun/wp)
+* Start docker image via ```docker run --name lahma-wp --rm -e WORDPRESS_DB_HOST=host.docker.internal:3306 -e WORDPRESS_DB_USER=<USER> -e WORDPRESS_DB_PASSWORD=<PSWD> -e WORDPRESS_DB_NAME=<DB> -p 8015:80  --volume $(pwd)/lahma:/var/www/html/wp-content/themes/lahma --volume $(pwd)/stable:/var/www/html/wp-content/themes/stable -vv -dt radio-lahmacun``` (note: you need to be in directory lahmacun/wp so that the themes can be set as volumes)
 * Change directory ownership (temporary!): https://github.com/mmmnmnm/lahmacun/issues/12
+
+You're ready to go!
+
+Visit `127.0.0.1:8015` to visit the Wordpress page and `127.0.0.1:8015/wp-admin` to login (use user: `mn` and password: `nm`). 
