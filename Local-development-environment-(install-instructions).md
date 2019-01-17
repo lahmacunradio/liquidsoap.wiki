@@ -15,4 +15,4 @@
 
 You're ready to go!
 
-Visit `127.0.0.1:8015` to visit the Wordpress page and `127.0.0.1:8015/wp-admin` to login (use user: `mn` and password: `nm`). 
+Visit `127.0.0.1` to visit the Wordpress page and `127.0.0.1:8015/wp-admin` to login (use user: `mn` and password: `nm`). 
