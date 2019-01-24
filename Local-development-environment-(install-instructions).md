@@ -10,7 +10,7 @@
 * Grant all privileges for \<USER\> on all tables of \<DB\>
 * Build docker image via ```docker build -t "radio-lahmacun" .``` (note: you need to be in directory lahmacun/wp so that the Dockerfile can be found) 
 * Import mock DB dump into \<DB\> via ```mysql -u <USER> -p lokallahma < mockup_db.dump``` (note: the dump file can be found in lahmacun/wp)
-* Start docker image via ```docker run --name lahma-wp --rm -e WORDPRESS_DB_HOST=host.docker.internal:3306 -e WORDPRESS_DB_USER=<USER> -e WORDPRESS_DB_PASSWORD=<PSWD> -e WORDPRESS_DB_NAME=<DB> -p 80:80  --volume $(pwd)/maker:/var/www/html/wp-content/themes/maker --volume $(pwd)/lahma_maker:/var/www/html/wp-content/themes/lahma_maker --volume $(pwd)/uploads:/var/www/html/wp-content/themes/uploads -vv -dt radio-lahmacun``` (note: you need to be in directory lahmacun/wp so that the themes can be set as volumes)
+* Start docker image via ```docker run --name lahma-wp --rm -e WORDPRESS_DB_HOST=host.docker.internal:3306 -e WORDPRESS_DB_USER=<USER> -e WORDPRESS_DB_PASSWORD=<PSWD> -e WORDPRESS_DB_NAME=<DB> -p 80:80  --volume $(pwd)/maker:/var/www/html/wp-content/themes/maker --volume $(pwd)/lahma_maker:/var/www/html/wp-content/themes/lahma_maker --volume $(pwd)/uploads:/var/www/html/wp-content/uploads -vv -dt radio-lahmacun``` (note: you need to be in directory lahmacun/wp so that the themes can be set as volumes)
 * Change directory ownership (temporary!): https://github.com/mmmnmnm/lahmacun/issues/12
 
 You're ready to go!
