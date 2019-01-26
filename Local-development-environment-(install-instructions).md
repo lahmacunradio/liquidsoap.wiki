@@ -19,3 +19,4 @@ Visit `127.0.0.1` to visit the Wordpress page and `127.0.0.1:8015/wp-admin` to l
 
 **Steps of delivering a new version**:
 * Export database, e.g., `mysqldump -u bpd -p lokallahma > mockup_db.dump`
+* ZIP content of `/wp/uploads` into `uploads.zip`
