@@ -27,3 +27,7 @@ Visit `127.0.0.1` to visit the Wordpress page and `127.0.0.1:8015/wp-admin` to l
 * `select option_value from wp_options where option_name='home';`
 * `select option_value from wp_options where option_name='siteurl';`
 
+**Useful scripts (for integrators)**:
+* export.sh: use it to export DB data and uploads and upload it to some place; 
+* import.sh: use it to download DB dump and uploads, import DB, copy uploads and update WP home site;
+
