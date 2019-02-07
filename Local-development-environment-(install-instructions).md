@@ -29,4 +29,6 @@ Visit `127.0.0.1` (Mac) to visit the Wordpress page and `127.0.0.1:8015/wp-admin
 **Useful scripts (for integrators)**:
 * export.sh: use it to export DB data and uploads and upload it to some place; **open the file to enter user/server specific data**
 * import.sh: use it to download DB dump and uploads, import DB, copy uploads and update WP home site; **open the file to enter user/server specific data**
+* **Note**: create a local copy of each script (e.g., import_local.sh) with your specific details and make sure that mysql/unzip etc. commands are on your PATH (or add custom paths in the file otherwise). 
+
 
