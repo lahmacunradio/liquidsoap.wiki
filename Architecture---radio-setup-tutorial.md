@@ -9,5 +9,8 @@
 
 2. **Set up Wordpress**
 * Clone repository: `git clone https://github.com/mmmnmnm/lahmacun.git`
-* Build our Wordpress in Docker. See detailed instructions [here](https://github.com/mmmnmnm/lahmacun/wiki/Local-development-environment-(install-instructions)).  
+* Create new MYSQL database. 
+* (Optional) Import data: 
+  * Import existing database content (using database user from Step 1). See detailed instructions [here](https://github.com/mmmnmnm/lahmacun/wiki/Local-development-environment-(install-instructions)).  
+  * Import meda (pictures etc.): ...
 
