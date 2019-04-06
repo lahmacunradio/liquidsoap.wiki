@@ -4,6 +4,10 @@
 * Initial install <br>
 `apt-get update`<br>
 `apt-get install mysql-server`
-* Add new admin user for remote access: https://linuxize.com/post/how-to-install-mysql-on-ubuntu-18-04/
+* Add new admin user for remote access (see details [here](https://linuxize.com/post/how-to-install-mysql-on-ubuntu-18-04/)) <br>
+`GRANT ALL PRIVILEGES ON *.* TO 'administrator'@'localhost' IDENTIFIED BY 'very_strong_password';`
 
-2. 
+2. **Set up Wordpress**
+* Clone repository: `git clone https://github.com/mmmnmnm/lahmacun.git`
+* Build our Wordpress in Docker. See detailed instructions [here](https://github.com/mmmnmnm/lahmacun/wiki/Local-development-environment-(install-instructions)).  
+
