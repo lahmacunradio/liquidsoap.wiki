@@ -15,4 +15,4 @@
 * (Optional) Import data: 
   * Import existing database content (using database user from Step 1). Don't forget to update the home and site URL! See detailed instructions [here](https://github.com/mmmnmnm/lahmacun/wiki/Local-development-environment-(install-instructions)).  
   * Import data (uploads etc.): copy data from the source Wordpress installation (e.g., /wp-content/uploads) to the target Worpress installation. 
-
+* Test Wordpress connectivity with database via: `docker run --name lahma-wp --rm -e WORDPRESS_DB_HOST=host.docker.internal:3306 -e WORDPRESS_DB_USER=<USER> -e WORDPRESS_DB_PASSWORD=<PSWD> -e WORDPRESS_DB_NAME=<DB> -p 80:80 --volume $(pwd)/wp/wp-content/themes/maker:/var/www/html/wp-content/themes/maker --volume $(pwd)/wp/wp-content/themes/lahma_maker:/var/www/html/wp-content/themes/lahma_maker --volume $(pwd)/wp/wp-content/uploads:/var/www/html/wp-content/uploads -vv radio-lahmacun`
