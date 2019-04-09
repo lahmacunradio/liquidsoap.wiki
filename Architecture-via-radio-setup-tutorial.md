@@ -14,5 +14,5 @@
 * Create new MYSQL database. 
 * (Optional) Import data: 
   * Import existing database content (using database user from Step 1). Don't forget to update the home and site URL! See detailed instructions [here](https://github.com/mmmnmnm/lahmacun/wiki/Local-development-environment-(install-instructions)).  
-  * Import meda (pictures etc.): ...
+  * Import data (uploads etc.): copy data from the source Wordpress installation (e.g., /wp-content/uploads) to the target Worpress installation. 
 
