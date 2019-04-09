@@ -17,6 +17,8 @@
   * Import data (uploads etc.): copy data from the source Wordpress installation (e.g., /wp-content/uploads) to the target Worpress installation. 
 * Test Wordpress connectivity with database via: `docker run --name lahma-wp --rm -e WORDPRESS_DB_HOST=host.docker.internal:3306 -e WORDPRESS_DB_USER=<USER> -e WORDPRESS_DB_PASSWORD=<PSWD> -e WORDPRESS_DB_NAME=<DB> -p 80:80 --volume $(pwd)/wp/wp-content/themes/maker:/var/www/html/wp-content/themes/maker --volume $(pwd)/wp/wp-content/themes/lahma_maker:/var/www/html/wp-content/themes/lahma_maker --volume $(pwd)/wp/wp-content/uploads:/var/www/html/wp-content/uploads -vv radio-lahmacun`
 
+Before the following two steps, make sure your domain (www.example.com) points to the IP address of your server. 
+
 3. **Set HTTPS for Wordpress**
 * Make sure that the Wordpress container is stopped. If not, use `docker stop lahma-wp`.
 * Install Nginx web server and start it. 
@@ -25,6 +27,13 @@
 * Start Wordpress container (see above) with following port mapping according to the proxy config. 
 * Change home and site URL address from http to https in Wordpress setting. 
 
-4. ** Set HTTPS for Azuracast***
-* Stop Nginx and the Wordpress container. 
+Before you go on, [install](https://www.azuracast.com/install.html) Azuracast. 
+
+4. **Set HTTPS for Azuracast**
+* Stop Nginx and the Wordpress container.
+* Make sure Azuracast is using the standard port setting (80 for http and 443 for https). See how to change ports [here](https://github.com/AzuraCast/AzuraCast/blob/master/SUPPORT.md).
+* Set HTTPS for Azuracast using the command [here](https://www.azuracast.com/docker_sh.html#available-commands).
+* Change (back) the custom ports.
+
+READY!    
  
