@@ -24,4 +24,7 @@
 * Replace nginx config with proxy version (contact us for it). Restart Nginx. 
 * Start Wordpress container (see above) with following port mapping according to the proxy config. 
 * Change home and site URL address from http to https in Wordpress setting. 
+
+4. ** Set HTTPS for Azuracast***
+* Stop Nginx and the Wordpress container. 
  
