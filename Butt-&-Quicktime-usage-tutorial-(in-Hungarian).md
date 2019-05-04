@@ -9,7 +9,7 @@
 8. Ennyike. Az adás elején Play gomb. Ezután ellenőrizd a honlapon, hogy tényleg látszik-e a műsor (a Play gomb után pár másodperc késéssel jelenik csak meg) és ha tudsz telefonon hallgass bele, hogy hallatszik-e a zene (azért telefonon, mert a laptop kimenetét jobb nem bojgatni). Ha esetleg az alcím nem látszik helyesen, akkor a Stream fül alatt rá lehet OK-zni még egy-kétszer (kis várás után elvileg megjelenik). 
 9. Adás végén Stop gomb. 
  
-**QuickTime (felvételhez): **
+**QuickTime (felvételhez):**
 1. Indítsd el a QuickTime-ot, és File -> New Audio Recording. 
 2. Ellenőrízd itt is, hogy az USB Codec van kiválasztva (lsd. Kép 4). 
 3. Ennyike. Az adás elején Record gomb, végén Stop gomb. A fájlt mentsd el. 
