@@ -2,7 +2,7 @@
 1. Lépj be a laptopra. Jelszó: *** (kérdezd admint). 
 2. A bekapcsolt (Numark) mixert USB-vel kösd össze a laptoppal.
 3. Indítsd el a Butt progit. 
-4. Ellenőrizd, hogy az Audio fülön az Audio Device alatt az USB Codec van kiválasztva (lsd. Kép 1, csak nekem nem nincs most USB hangkártya csatlakoztatva, így az nem látszik a képen), ha nem, akkor válaszd ki azt. 
+4. Az Audio fülön az Audio Device alatt válaszd ki a megfelelő forrást, tipikusan "USB Codec" (lsd. Kép 1, csak nekem nem nincs most USB hangkártya csatlakoztatva, így az nem látszik a képen). 
 5. A Main fülön a Server alatt a Lahmacun legyen kiválasztva (ha nincs ilyen, csinálj újat), katt az EDIT-re és a következő adatokat töltsd ki (lsd. Kép 2, elvileg csak a user nevet és a jelszót kell átírni). Save ebben az ablakban és aztán megint Save a Main fül alján. 
 6. A Stream fül Update song name manually mezőben add meg a műsor alcímét (Kép 3). Sajnos az nem opció, hogy nem adsz meg semmit. 
 7. Zárd be és indítsd újra a Buttot és ellenőrizd a 4-6 pontokban beállított adatok helyességét. 
@@ -17,4 +17,6 @@
 Kép 1: 
 ![](https://github.com/mmmnmnm/lahmacun/blob/master/tutorial_images/butt_audio_device1.png)
 
+Kép 2: 
+![](https://github.com/mmmnmnm/lahmacun/blob/master/tutorial_images/butt_server_user_settings1.png)
 
