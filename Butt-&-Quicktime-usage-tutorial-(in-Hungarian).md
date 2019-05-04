@@ -11,7 +11,7 @@
  
 **QuickTime (felvételhez): **
 1. Indítsd el a QuickTime-ot, és File -> New Audio Recording. 
-2. Ellenőrízd itt is, hogy az USB Codec van kiválasztva (lsd. Kép 3, megint, nálam ilyen most nincs). 
+2. Ellenőrízd itt is, hogy az USB Codec van kiválasztva (lsd. Kép 4). 
 3. Ennyike. Az adás elején Record gomb, végén Stop gomb. A fájlt mentsd el. 
 
 Kép 1: 
@@ -19,4 +19,10 @@ Kép 1:
 
 Kép 2: 
 ![](https://github.com/mmmnmnm/lahmacun/blob/master/tutorial_images/butt_server_user_settings1.png)
+
+Kép 3: 
+![](https://github.com/mmmnmnm/lahmacun/blob/master/tutorial_images/butt_show_name1.png)
+
+Kép 4: 
+![](https://github.com/mmmnmnm/lahmacun/blob/master/tutorial_images/quicktime_device_setting1.png)
 
