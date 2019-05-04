@@ -15,3 +15,6 @@
 3. Ennyike. Az adás elején Record gomb, végén Stop gomb. A fájlt mentsd el. 
 
 Kép 1: 
+![](https://github.com/mmmnmnm/lahmacun/blob/master/tutorial_images/butt_audio_device1.png)
+
+
