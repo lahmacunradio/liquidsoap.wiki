@@ -1,1 +1,1 @@
-Welcome to the lahmacun wiki!
+Welcome to the Lahmacun wiki!
