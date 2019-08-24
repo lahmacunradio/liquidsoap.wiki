@@ -9,7 +9,7 @@
 * Grant all privileges for \<USER\> on all tables of \<DB\>
 * Build docker image via ```docker build -t "radio-lahmacun" .``` (note: you need to be in directory lahmacun/wp so that the Dockerfile can be found) 
 * Import mock DB dump into \<DB\> via ```mysql -u <USER> -p lokallahma < mockup_db.dump``` (note: the dump file can be found in lahmacun/wp)
-* In **/lahmacun** start docker image via ```docker run --name lahma-wp --rm -e WORDPRESS_DB_HOST=host.docker.internal:3306 -e WORDPRESS_DB_USER=<USER> -e WORDPRESS_DB_PASSWORD=<PSWD> -e WORDPRESS_DB_NAME=<DB> -p 80:80  --volume $(pwd)/wp/wp-content/themes/maker:/var/www/html/wp-content/themes/maker --volume $(pwd)/wp/wp-content/themes/lahma_maker:/var/www/html/wp-content/themes/lahma_maker --volume $(pwd)/wp/wp-content/uploads:/var/www/html/wp-content/uploads --volume $(pwd)/php.ini:/usr/local/etc/php/php.ini -vv -dt radio-lahmacun``` (note: you need to be in directory lahmacun/wp so that the themes can be set as volumes)
+* In **/lahmacun** start docker image via ```docker run --restart always --name lahma-wp -e WORDPRESS_DB_HOST=host.docker.internal:3306 -e WORDPRESS_DB_USER=<USER> -e WORDPRESS_DB_PASSWORD=<PSWD> -e WORDPRESS_DB_NAME=<DB> -p 80:80  --volume $(pwd)/wp/wp-content/themes/maker:/var/www/html/wp-content/themes/maker --volume $(pwd)/wp/wp-content/themes/lahma_maker:/var/www/html/wp-content/themes/lahma_maker --volume $(pwd)/wp/wp-content/uploads:/var/www/html/wp-content/uploads --volume $(pwd)/php.ini:/usr/local/etc/php/php.ini -vv -dt radio-lahmacun``` (note: you need to be in directory lahmacun/wp so that the themes can be set as volumes)
 
 Note: `host.docker.internal` would be the host's IP address in case of a remote server. 
 
