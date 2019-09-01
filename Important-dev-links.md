@@ -1,1 +1,0 @@
-Liquidsoap version in use: https://github.com/AzuraCast/AzuraCast/issues/1513#issuecomment-491102552
