@@ -18,7 +18,7 @@ Kép 1:
 ![](https://github.com/mmmnmnm/lahmacun/blob/master/tutorial_images/butt_audio_device1.png)
 
 Kép 2: 
-![](https://github.com/mmmnmnm/lahmacun/blob/master/tutorial_images/butt_server_user_settings1.png)
+![](/pictures/butt_streaming_URL.png)
 
 Kép 3: 
 ![](https://github.com/mmmnmnm/lahmacun/blob/master/tutorial_images/butt_show_name1.png)
