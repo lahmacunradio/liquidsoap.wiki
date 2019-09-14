@@ -15,14 +15,14 @@
 3. Ennyike. Az adás elején Record gomb, végén Stop gomb. A fájlt mentsd el. 
 
 Kép 1: 
-![](https://github.com/mmmnmnm/lahmacun/blob/master/tutorial_images/butt_audio_device1.png)
+[[/images/butt_audio_device1.png|Audio device]]
 
 Kép 2: 
 [[/images/butt_streaming_URL.png|Streaming URL]]
 
 Kép 3: 
-![](https://github.com/mmmnmnm/lahmacun/blob/master/tutorial_images/butt_show_name1.png)
+[[/images/butt_show_name1.png|Song name]]
 
 Kép 4: 
-![](https://github.com/mmmnmnm/lahmacun/blob/master/tutorial_images/quicktime_device_setting1.png)
+[[/images/quicktime_device_setting1.png|Quicktime source]]
 
