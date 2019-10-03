@@ -7,8 +7,11 @@
   * If you have access to the Lahmacun servers, you may copy them from server. In this case you need to make the following two steps: 1) replace nginx configuration with non-https version and 2) delete server line in the final nginx configuration. 
 3. CD into `.wp` and run `docker-compose up -d`.
 4. Open a browser and you'll find Wordpress at `localhost`. Follow the instructions. 
-5. Import DB if needed. Note: for that, you have to ssh into the corresponding container. 
- 
+5. Import DB if needed. 
+  * Note: for that, you have to ssh into the corresponding container via `docker-compose exec wordpress /bin/sh`. 
+
+TODO: how to copy DB dump into container on Mac (named volumes work differently), ...
+
 You're ready to go!
 
 Visit `127.0.0.1` (Mac) to visit the Wordpress page and `127.0.0.1:8015/wp-admin` to login (use user: `mn` and password: `nm`). 
