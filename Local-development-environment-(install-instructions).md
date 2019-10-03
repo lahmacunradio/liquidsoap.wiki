@@ -8,7 +8,7 @@
 3. CD into `.wp` and run `docker-compose up -d`.
 4. Open a browser and you'll find Wordpress at `localhost`. Follow the instructions. 
 5. Import DB if needed. 
-  * Note: for that, you have to ssh into the corresponding container via `docker-compose exec wordpress /bin/sh`. 
+  * Note: for that, you have to ssh into the corresponding container via `docker-compose exec db /bin/sh`. 
 
 TODO: how to copy DB dump into container on Mac (named volumes work differently), ...
 
