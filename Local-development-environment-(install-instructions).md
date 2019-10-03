@@ -1,18 +1,14 @@
 **Prerequisite**:
-* Install docker
-* Install a database, e.g. MySQL (note: make sure use "Legacy Password Authentication", see links below)
-* Note: you don't need a web server (Apache, NGINX, etc.), it's included in the Docker image (read on)
+* Install `docker` and `docker-compose`.
 
 **Steps**:
-* Create a MySQL \<USER\> with some \<PSWD\> (password)
-* Create a MySQL \<DB\> (database)
-* Grant all privileges for \<USER\> on all tables of \<DB\>
-* Build docker image via ```docker build -t "radio-lahmacun" .``` (note: you need to be in directory lahmacun/wp so that the Dockerfile can be found) 
-* Import mock DB dump into \<DB\> via ```mysql -u <USER> -p lokallahma < mockup_db.dump``` (note: the dump file can be found in lahmacun/wp)
-* In **/lahmacun** start docker image via ```docker run --restart always --name lahma-wp -e WORDPRESS_DB_HOST=host.docker.internal:3306 -e WORDPRESS_DB_USER=<USER> -e WORDPRESS_DB_PASSWORD=<PSWD> -e WORDPRESS_DB_NAME=<DB> -p 80:80  --volume $(pwd)/wp/wp-content/themes/maker:/var/www/html/wp-content/themes/maker --volume $(pwd)/wp/wp-content/themes/lahma_maker:/var/www/html/wp-content/themes/lahma_maker --volume $(pwd)/wp/wp-content/uploads:/var/www/html/wp-content/uploads --volume $(pwd)/php.ini:/usr/local/etc/php/php.ini -vv -dt radio-lahmacun``` (note: you need to be in directory lahmacun/wp so that the themes can be set as volumes)
-
-Note: `host.docker.internal` would be the host's IP address in case of a remote server. 
-
+1. Clone Git repository. 
+2. Setup `./wp/nginx-conf` (directory and two files in it) and `./wp/.env` as explained [here](https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-with-docker-compose). 
+  * If you have access to the Lahmacun servers, you may copy them from server. In this case you need to make the following two steps: 1) replace nginx configuration with non-https version and 2) delete server line in the final nginx configuration. 
+3. CD into `.wp` and run `docker-compose up -d`.
+4. Open a browser and you'll find Wordpress at `localhost`. Follow the instructions. 
+5. Import DB if needed. Note: for that, you have to ssh into the corresponding container. 
+ 
 You're ready to go!
 
 Visit `127.0.0.1` (Mac) to visit the Wordpress page and `127.0.0.1:8015/wp-admin` to login (use user: `mn` and password: `nm`). 
