@@ -10,7 +10,7 @@
 * You may setup a machine with 2GB RAM, 1GB may be insufficient. 
 * Name your server such as `mycoolestradio.hu`.
 * Clone Git repository. 
-* Setup `nginx-conf` (directory and two files in it) and `.env` as explained [here](https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-with-docker-compose). 
+* Setup `./wp/nginx-conf` (directory and two files in it) and `./wp/.env` as explained [here](https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-with-docker-compose). 
 * Install Wordpress in `./wp`. 
 
 **3. Connect two servers**
