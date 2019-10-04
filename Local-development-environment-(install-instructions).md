@@ -15,8 +15,8 @@
     * Log into mysql shell by `mysql -u [DB_USER] -p [DB_NAME]` and run 
 
 ```
-update wp_options set option_value='localhost' where option_name='home';
-update wp_options set option_value='localhost' where option_name='siteurl';
+update wp_options set option_value='http://localhost' where option_name='home';
+update wp_options set option_value='http://localhost' where option_name='siteurl';
 ```
 
 TODO: adjust player
