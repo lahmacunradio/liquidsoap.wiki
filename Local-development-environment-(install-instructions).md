@@ -19,19 +19,11 @@ update wp_options set option_value='http://localhost' where option_name='home';
 update wp_options set option_value='http://localhost' where option_name='siteurl';
 ```
 
-TODO: adjust player
+**You're ready to go!**
 
-You're ready to go!
-
-**Useful commands (for integrators)**: 
-* `update wp_options set option_value='http://bla.com' where option_name='home';`
-* `update wp_options set option_value='http://bla.com' where option_name='siteurl';`
+**Useful commands**: 
 * `select option_value from wp_options where option_name='home';`
 * `select option_value from wp_options where option_name='siteurl';`
 
-**Useful scripts (for integrators)**:
-* export.sh: use it to export DB data and uploads and upload it to some place; **open the file to enter user/server specific data**
-* import.sh: use it to download DB dump and uploads, import DB, copy uploads and update WP home site; **open the file to enter user/server specific data**
-* **Note**: create a local copy of each script (e.g., import_local.sh) with your specific details and make sure that mysql/unzip etc. commands are on your PATH (or add custom paths in the file otherwise). 
 
 
