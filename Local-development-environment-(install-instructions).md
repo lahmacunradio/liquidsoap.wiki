@@ -10,7 +10,7 @@
 5. Import DB.
     * If you're on Mac, mount new volume for DB dump file by adding the following line to the `docker-compose.yml` file: `./lahma_db.sql:/var/lib/mysql/lahma_db.sql`. Make sure that ./lahma_db.sql is a Lahmacun DB file. Contact us for such a test DB dump. 
     * Restart containers: run `docker-compose down` and `docker-compose up -d`. 
-    * SSH into the corresponding container via `docker-compose exec db /bin/bash`. 
+    * SSH into the corresponding container via `docker-compose exec db /bin/bash` and run `cd /var/lib/mysql`. 
     * Import DB by running `mysql -u [DB_USER] -p [DB_NAME] < lahma_db.sql` with the corresponding DB user and DB name from `.env`.
     * Log into mysql shell by `mysql -u [DB_USER] -p [DB_NAME]` and run 
 
