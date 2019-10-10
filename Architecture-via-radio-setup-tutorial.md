@@ -11,6 +11,7 @@
 * Name your server such as `mycoolestradio.hu`.
 * Clone Git repository. 
 * Setup `./wp/nginx-conf` (directory and two files in it) and `./wp/.env` as explained [here](https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-with-docker-compose). 
+* Increase the upload size (e.g., for high-res pictures) by adding a line in the `server` block such as `client_max_body_size 5M;`.
 * Install Wordpress in `./wp`. 
 
 **3. Connect two servers**
