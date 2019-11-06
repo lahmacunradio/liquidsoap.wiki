@@ -21,7 +21,7 @@ update wp_options set option_value='http://localhost' where option_name='siteurl
 
 **You're ready to go!**
 
-Note: pictures will be missing unless you don't upload them. 
+Note: pictures will be missing unless you upload them. 
 
 **Useful commands**: 
 * `select option_value from wp_options where option_name='home';`
