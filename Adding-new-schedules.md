@@ -1,7 +1,8 @@
 **Liquidsoap**
 
 1. Create new advanced playlist (in Azuracast webadmin). 
-    * Create new playlist. Set scheduling option to `Advanced playlist` in its `Scheduling` tab.  
+    * Create new playlist. Set scheduling option to `Advanced playlist` in its `Scheduling` tab.
+    * Note that all other settings (except the name are ignored for advanced playlists).   
 2. Add first show to new playlist
     * Upload first show. **Note**: this is needed otherwise Azuracast won't initiate the playlist properly (probably because it would think it's useless) and Liquidsoap will have a problem with it. In need possible but disliked workaround is adding existing media as fake. 
 3. Create new branch for show config changes. There are three things to update in [liquidsoap_custom.liq](https://github.com/mmmnmnm/lahmacun/blob/master/azuracast/liquidsoap_custom.liq) file: 
@@ -16,7 +17,8 @@
     * The keys are in a text file in the root folder. 
 7. Do `docker-compose down` and `docker-compose up -d`.
     * **Note**: this is necessary otherwise the new file won't be mounted properly. Also note that docker-compose restart won't do it. THIS STEP WILL RESTART THE ENTIRE RADIO BACKHAND SERVER AND THE CURRENT SONG WILL BE INTERRUPTED. NEVER DO IT DURING SCHEDULED SHOWS. THE BEST IS TO DO IT AT OFF TIMES AFTER CHECKING THAT NOBODY IS LISTENING. 
-7. Check the Azuracast log that there has been no error upon startup and that the new schedule has been loaded with 1 track (in webadmin).      
+8. Check the Azuracast log that there has been no error upon startup and that the new schedule has been loaded with 1 track (in webadmin).  
+9. Document actions in our shared table for new future shows (aka Új műsorok beforgatása).      
  
 **Front-end checks**:
   * the show has a sub-page; 
