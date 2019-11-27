@@ -10,8 +10,8 @@
     * Add the time schedule based on the existing ones e.g. [this](https://github.com/mmmnmnm/lahmacun/blob/db4916824f8e861fe78b34ae0a20bbae52716280/azuracast/liquidsoap_custom.liq#L339). **Note**: currently (winter time) we're one ahead of the server time (UTC+1).  
 4. Open pull request 
     * This way front & back-end can be verified, staged, & published in sync. 
-5. Log into the Azurcast server and pull the latest commit. 
-    * **Note**: you will have to reset git (`git reset --hard`) because the liquidsoap_custom.liq file has been locally changed upon the last schedule update. (see step 6)
+5. Log into the Azurcast server reset then pull the latest commit. 
+    * **Note**: you will have to reset git (`git reset --hard` or `git checkout -- <filepath>`) because the `liquidsoap_custom.liq` file has been locally changed upon the last schedule update. (see step #6)
 6. Go to `./lahmacun/azuracast/` and search & replace the `AZURA_KEY` and `ICECAST_KEY` in the new `liquidsoap_custom.liq` file.
     * The keys are in a text file in the root folder. 
 7. Do `docker-compose down` and `docker-compose up -d`.
