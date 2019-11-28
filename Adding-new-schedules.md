@@ -2,7 +2,7 @@
 
 1. Create new advanced playlist (in Azuracast webadmin). 
     * Create new playlist. Set scheduling option to `Advanced playlist` in its `Scheduling` tab.
-    * Note that all other settings (except the name are ignored for advanced playlists).   
+    * Note that all other settings (except the name) are ignored for advanced playlists.   
 2. Add first show to new playlist
     * Upload first show. **Note**: this is needed otherwise Azuracast won't initiate the playlist properly (probably because it would think it's useless) and Liquidsoap will have a problem with it. In need possible but disliked workaround is adding existing media as fake. 
 3. Create new branch for show config changes. There are three things to update in [liquidsoap_custom.liq](https://github.com/mmmnmnm/lahmacun/blob/master/azuracast/liquidsoap_custom.liq) file: 
