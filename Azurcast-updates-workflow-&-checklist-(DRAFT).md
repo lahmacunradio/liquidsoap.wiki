@@ -1,3 +1,21 @@
-1. Check Azuracast commits/releases
-2. (Optional): create new branch to experiment etc.
-    * Sometimes you need to adjust the custom LS config
+- [ ] Check Azuracast commits/releases: what features do we expect? 
+
+Complete following checklist on **dev server**. 
+
+- [ ] Azuracast checks
+    - [ ] Upload media
+    - [ ] Edit media data (add art work, change title)
+    - [ ] Change playlist (e.g., add newly loaded media to off air)
+- [ ] Liquidsoap (LS) checks
+    - [ ] No errors/warning in LS logs
+    - [ ] Radio starts and plays 
+    - [ ] Try if jingle is played between two off air tracks 
+    - [ ] Try live source 
+        - [ ] if it connects
+        - [ ] if the current music fades out before switching to live source
+        - [ ] if the front end looks ok
+        - [ ] if the the music fades back after disconnecting the live source
+    - [ ] Try scheduled show (hint: play with time in LS config)
+        - [ ] if it gets started
+        - [ ] if fading out off air music before works
+        - [ ] if fading in off air music after works
