@@ -8,6 +8,7 @@ Complete following checklist on **dev server**.
     - [ ] Change playlist (e.g., add newly loaded media to off air)
 - [ ] Liquidsoap (LS) checks
     - [ ] No errors/warning in LS logs
+        - [ ] Check if all playlists load their respective track(s)
     - [ ] Radio starts and plays 
     - [ ] Try if jingle is played between two off air tracks 
     - [ ] Try live source 
