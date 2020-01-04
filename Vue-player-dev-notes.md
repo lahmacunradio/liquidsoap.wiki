@@ -7,3 +7,7 @@ Our player is implemented in Vue, based on Azuracast's public player.
 Prerequisites: Node.js needs to be installed on your machine. 
 
 See more here: https://github.com/mmmnmnm/lahmacun/issues/73
+
+Debug Vue code in browser: 
+1. Install browser extension, e.g., [this](https://chrome.google.com/webstore/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd?hl=en) for Chrome. 
+2. Enable debugging by copying this to the start of the `radio_player.js` file: `Vue.config.devtools = true;`
