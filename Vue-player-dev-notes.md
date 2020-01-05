@@ -8,6 +8,10 @@ Prerequisites: Node.js needs to be installed on your machine.
 
 See more here: https://github.com/mmmnmnm/lahmacun/issues/73
 
-Debug Vue code in browser: 
+**Debugging** 
+
+This is how you can monitor Vue values in your browser: 
 1. Install browser extension, e.g., [this](https://chrome.google.com/webstore/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd?hl=en) for Chrome. 
 2. Enable debugging by copying this to the start of the `radio_player.js` file: `Vue.config.devtools = true;`
+
+For more advanced code debugging check [this](https://vuejs.org/v2/cookbook/debugging-in-vscode.html) (we haven't tried it). 
