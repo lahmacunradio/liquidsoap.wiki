@@ -6,6 +6,7 @@ Complete following checklist on **dev server**.
     - [ ] Upload media
     - [ ] Edit media data (add art work, change title)
     - [ ] Change playlist (e.g., add newly loaded media to off air)
+    - [ ] Add/rename playlist
 - [ ] Liquidsoap (LS) checks
     - [ ] No errors/warning in LS logs
         - [ ] Check if all playlists load their respective track(s)
