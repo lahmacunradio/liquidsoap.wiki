@@ -4,3 +4,5 @@
 1. Run image built in step 1 and bind mount your Liquidsoap configuration file, e.g., by `docker run -v ~/lahmacun_github/lahmacun/azuracast/liquidsoap_custom.liq:/var/azuracast/liquidsoap_custom.liq -it --user=azuracast --entrypoint /bin/bash liquidsoap-local:2.0.0-beta2`
    * Note: you can now edit the Liquidsoap configuration file on your host machine and the changed will be reflected the Liquidsoap image too. 
    * Note: the `azuracast` user is required by Azuracast (using this image in our radio stack) and the Liquidsoap image is built using this user. 
+1. Run the Liquidsoap configuration file by `liquidsoap ~/liquidsoap_custom.liq`.   
+
