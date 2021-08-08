@@ -1,4 +1,4 @@
-**Example (DJ setup) for live show:**
+**Setup overview**
 
 [[/images/lahma_dj_setup.png|Basic DJ setup for live show]]
 
