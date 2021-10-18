@@ -8,7 +8,7 @@
    * Note: you may want to use **actual playlists and actual files** for your tests. Playlists (`m3u`) look something this on the inside: `annotate:title="48",artist="Sub Burek",duration="3450.",song_id="e04b843cdcf58479cd500905e31b311e",media_id="1992",liq_amplify="0.dBdB",playlist_id="2":/var/azuracast/stations/lahmacun_radio/media/sub_burek-48.mp3`. You can create some playlists and audio files locally (typically under `./stations/lahmacun_radio/playlists` and `./stations/lahmacun_radio/media` resp.) and mount them into the container. 
    * A **full-fledged docker run command** example can be this: `docker run -v ~/lahmacun_github/lahmacun/azuracast/liquidsoap_custom_delay_example.liq:/var/azuracast/liquidsoap_custom.liq -v ~/lahmacun_github/lahmacun/azuracast/test/icecast_test.xml:/var/azuracast/icecast_test.xml -v ~/lahmacun_github/stations\ media\ \(local\):/var/azuracast/stations/lahmacun_radio/ -p 127.0.0.1:8000:8000/tcp  -it --user=azuracast --entrypoint /bin/bash liquidsoap-local:2.0.0`
   
-1. **Run the test Icecast server** (included in the image) by `icecast -c icecast_test.xml` (`icecast_test.xml` can be found under `/azuracast/test`).
+1. **Run the test Icecast server** (included in the image) by `icecast -c icecast_test.xml -b` (`icecast_test.xml` can be found under `/azuracast/test`). Note that the `-b` option to run the Icecast server in the background. 
 
 1. **Run Liquidsoap configuration** file by `liquidsoap /var/azuracast/liquidsoap_custom.liq`.   
 
